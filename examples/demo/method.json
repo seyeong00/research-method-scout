@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "example-selective-reuse",
+  "name": "반복 계산 결과의 선택적 재사용 — 가상 예제",
+  "is_example": true,
+  "mechanism": "입력과 계산 버전이 같은 요청의 중간 결과를 저장하고 다시 사용한다.",
+  "problem": "반복되는 계산으로 처리 시간이 늘어나는 상황을 줄이고 싶다.",
+  "improvement_targets": ["요청 처리 시간", "중복 계산 횟수"],
+  "tradeoffs": ["중간 결과 저장 공간", "캐시 조회 비용"],
+  "assumptions": ["같은 입력과 버전에서 결과가 동일하다", "반복되는 입력이 있다"],
+  "exclusion_conditions": ["입력이 항상 고유하다", "재사용할 결과보다 조회 비용이 크다"],
+  "claims": [
+    {
+      "text": "반복 입력이 충분하면 결과 재사용으로 계산량을 줄일 수 있을 것이다.",
+      "status": "hypothesis",
+      "evidence_ids": []
+    }
+  ],
+  "resources": {
+    "hardware": [],
+    "data": [],
+    "code": [],
+    "time_budget": null
+  },
+  "source_domains": ["일반 계산 처리"],
+  "target_domains": ["데이터베이스", "기계학습"],
+  "unknowns": ["실제 데이터의 반복 비율", "사용 가능한 메모리", "조회 비용과 재계산 비용의 차이"]
+}

@@ -1,0 +1,74 @@
+{
+  "network": {
+    "name": "네트워크",
+    "aliases": ["networking", "networks", "네트워킹"],
+    "venues": {"SIGCOMM": "https://www.sigcomm.org/events/sigcomm-conference", "NSDI": "https://www.usenix.org/conferences/byname/178"},
+    "example": "NGINX에서 같은 정적 파일을 동시 연결 수를 바꿔 내려받기"
+  },
+  "storage": {
+    "name": "스토리지",
+    "aliases": ["storage systems", "저장 시스템", "저장장치"],
+    "venues": {"FAST": "https://www.usenix.org/conferences/byname/146"},
+    "example": "Ceph에서 복제본 수를 고정하고 4 MiB 객체 동시 쓰기"
+  },
+  "hpc": {
+    "name": "고성능 컴퓨팅(HPC)",
+    "aliases": ["고성능 컴퓨팅", "high performance computing", "슈퍼컴퓨팅", "고에너지 물리 컴퓨팅", "고에너지 물리 데이터 전송", "high energy physics computing"],
+    "venues": {"SC": "https://supercomputing.org/conference-history/", "HPDC": "https://hpdc.sci.utah.edu/", "CHEP (고에너지 물리 응용)": "https://www.jlab.org/conference/CHEP2023"},
+    "example": "두 노드에서 LAMMPS 시뮬레이션 실행 또는 고에너지 물리 응용에서 XRootD 파일 읽기"
+  },
+  "hardware": {
+    "name": "하드웨어·컴퓨터 구조",
+    "aliases": ["하드웨어", "컴퓨터 구조", "computer architecture"],
+    "venues": {"ISCA": "https://www.iscaconf.org/", "MICRO": "https://www.microarch.org/"},
+    "example": "gem5에서 같은 행렬 곱셈을 캐시 용량별로 실행"
+  },
+  "database": {
+    "name": "데이터베이스",
+    "aliases": ["databases", "DB"],
+    "venues": {"SIGMOD": "https://www.sigmod.org/conferences/", "VLDB": "https://www.vldb.org/pvldb/"},
+    "example": "PostgreSQL에서 동시 세션 수를 바꿔 읽기 전용 트랜잭션 실행"
+  },
+  "data-mining": {
+    "name": "데이터 마이닝",
+    "aliases": [],
+    "venues": {"KDD": "https://kdd.org/conferences", "ICDM": "https://www.computer.org/csdl/proceedings/1000179"},
+    "example": "Spark FP-Growth로 같은 장바구니 기록에서 최소 거래 비율별로 빈발 상품 조합 탐색"
+  },
+  "ml-systems": {
+    "name": "머신러닝 시스템",
+    "aliases": ["machine learning systems", "기계학습 시스템", "MLSys"],
+    "venues": {"MLSys": "https://proceedings.mlsys.org/"},
+    "example": "Triton에서 같은 모델에 동시 추론 요청 수를 늘리며 처리량과 응답 시간 측정"
+  },
+  "algorithms": {
+    "name": "알고리즘",
+    "aliases": ["algorithm"],
+    "venues": {"SODA": "https://www.siam.org/conferences-events/past-event-archive/soda26/", "ALENEX": "https://www.siam.org/conferences-events/past-event-archive/alenex26/"},
+    "example": "같은 가중치 그래프에서 NetworkX 다익스트라와 최단거리 결과 및 실행 시간 비교"
+  },
+  "pl": {
+    "name": "프로그래밍 언어",
+    "aliases": ["programming language", "programming languages"],
+    "venues": {"PLDI": "https://www.sigplan.org/Conferences/PLDI/", "POPL": "https://www.sigplan.org/Conferences/POPL/"},
+    "example": "LLVM 최적화를 켜고 끈 프로그램의 출력과 실행 시간 비교"
+  },
+  "software-engineering": {
+    "name": "소프트웨어 공학",
+    "aliases": ["소프트웨어", "software", "SE"],
+    "venues": {"ICSE": "https://www.icse-conferences.org/", "FSE": "https://conf.researchr.org/series/fse"},
+    "example": "Apache Commons Lang에서 전체 테스트와 선택한 테스트의 실행 시간 및 누락한 실패 비교"
+  },
+  "hci": {
+    "name": "인간–컴퓨터 상호작용(HCI)",
+    "aliases": ["인간 컴퓨터 상호작용", "human computer interaction"],
+    "venues": {"CHI": "https://chi2026.acm.org/", "UIST": "https://uist.acm.org/2026/archive/"},
+    "example": "Zotero 검색 화면별로 참가자가 원하는 논문을 찾는 비율과 소요 시간 비교"
+  },
+  "security": {
+    "name": "보안",
+    "aliases": ["컴퓨터 보안", "정보 보안", "computer security", "cybersecurity"],
+    "venues": {"USENIX Security": "https://www.usenix.org/conferences/byname/108", "ACM CCS": "https://www.sigsac.org/ccs.html"},
+    "example": "Open Policy Agent에서 허용·거부 정답을 정한 요청으로 접근 권한 판정 확인"
+  }
+}
